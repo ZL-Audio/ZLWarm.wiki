@@ -1,4 +1,4 @@
-Welcome to the ZLWarm Wiki! If you have not downloaded ZLWarm, [download it](https://github.com/zsliu98/ZLWarm/releases) and try it!
+Welcome to the ZLWarm Wiki! If you have not downloaded ZLWarm, [download it](https://github.com/ZL-Audio/ZLWarm/releases) and try it!
 
 # Usages
 - To change the UI between the dark mode and the light mode, double-click the logo
